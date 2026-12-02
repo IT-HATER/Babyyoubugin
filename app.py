@@ -43,7 +43,7 @@ def get_horror_rooms():
     connection = sqlite3.connect("escape.db")
     connection.row_factory = sqlite3.Row
     cursor = connection.cursor()
-#hier ist der Bug
+#Hier ist der fehler 
     cursor.execute("""
         SELECT id, name, genre, horror, live_actor
         FROM room
